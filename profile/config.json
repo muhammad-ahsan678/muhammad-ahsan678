@@ -1,0 +1,108 @@
+{
+  "username": "muhammad-ahsan678",
+  "name": "Mehmed_",
+  "role": "Junior AI Developer",
+  "location": "Lahore, Pakistan",
+  "photoUrl": "https://github.com/muhammad-ahsan678.png",
+  "about": [
+    {
+      "message": "Building useful AI and web products",
+      "date": "today"
+    },
+    {
+      "message": "Learning AI, backend systems, and modern web development",
+      "date": "this week"
+    },
+    {
+      "message": "Shipped EdgeSQL, Senngo, and Dhaaga by Hani",
+      "date": "last month"
+    },
+    {
+      "message": "Started building software",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "C",
+    "C++",
+    "Python",
+    "SQL",
+    "Linux",
+    "VS Code",
+    "Antigravity",
+    "Claude",
+    "Codex",
+    "GitHub Copilot",
+    "Next.js",
+    "NestJS",
+    "HTML",
+    "CSS"
+  ],
+  "projects": [
+    {
+      "name": "EdgeSQL",
+      "url": "https://edgesql.ver.app",
+      "description": "A lightweight browser-based workspace for writing and exploring SQL queries.",
+      "language": "TypeScript",
+      "tags": [
+        "SQL",
+        "Next.js"
+      ]
+    },
+    {
+      "name": "Senngo",
+      "url": "https://senngo.vercel.app",
+      "description": "Share a file or text snippet using an expiring share link.",
+      "language": "TypeScript",
+      "tags": [
+        "File sharing",
+        "Expiring links",
+        "Next.js"
+      ]
+    },
+    {
+      "name": "Dhaaga by Hani",
+      "url": "https://dhaagabyhani.vercel.app",
+      "description": "Handcrafted clothing for infants, kids, and women, with ready-made and custom outfits delivered across Pakistan.",
+      "language": "TypeScript",
+      "tags": [
+        "E-commerce",
+        "Handcrafted",
+        "Next.js"
+      ]
+    },
+    {
+      "name": "EchoForge",
+      "url": "https://github.com/muhammad-ahsan678/EchoForge",
+      "description": "An Android audio transcription app powered by Google's AI.",
+      "language": "Kotlin",
+      "tags": [
+        "Android",
+        "Audio transcription",
+        "Google AI"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "name": "Instagram",
+      "url": "https://instagram.com/muhammad-ahsan-masood",
+      "icon": "instagram"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/muhammad-ahsan678",
+      "icon": "github"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/muhammad-ahsan-masood",
+      "icon": "linkedin"
+    },
+    {
+      "name": "Email",
+      "url": "mailto:mahsanmasood3@gmail.com",
+      "icon": "email"
+    }
+  ]
+}
